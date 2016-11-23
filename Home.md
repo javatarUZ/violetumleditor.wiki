@@ -78,3 +78,11 @@ UML_UZ-37 Udoskonalenie działania przycisku PPM na diagramie.
 
 UML_UZ-38 Skróty klawiszowe dla narzędzi [klasa, kreska itd.]
 
+UML_UZ-39 Graficzne oznaczenia Baz Danych, API
+
+UML_UZ-40 Poprawa enumeratorów - wyliczenia
+
+UML_UZ-41 Zapis projektu w postaci SVG / lub jakiejś innej wektorowej postaci
+
+UML_UZ-42 Dodanie managera klas
+
