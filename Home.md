@@ -86,3 +86,6 @@ UML_UZ-41 Zapis projektu w postaci SVG / lub jakiejś innej wektorowej postaci
 
 UML_UZ-42 Dodanie managera klas
 
+UML_UZ-43 szybki powrót do "zaznacz" w diagramie przypadkow uzycia po wykorzystaniu rzeczy
+
+UML_UZ-44 poprawa budowania projektu do exe
