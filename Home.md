@@ -89,3 +89,5 @@ UML_UZ-42 Dodanie managera klas
 UML_UZ-43 szybki powrót do "zaznacz" w diagramie przypadkow uzycia po wykorzystaniu rzeczy
 
 UML_UZ-44 poprawa budowania projektu do exe
+
+UML_UZ-45 Dodanie walidatorów
